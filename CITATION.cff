@@ -7,5 +7,8 @@ authors:
     given-names: "Daniel"
   - name: "El Quantificador (LIDE)"
     website: "https://elquantificador.org/"
+url: "https://elquantificador.org/post/economia/2026-06-01-enighur-ingresos-gastos-ecuador/"
+date-released: "2026-06-05"
 repository-code: "https://github.com/elquantificador/enighur-quantificador"
 license: MIT
+# MIT corresponde al código; consulta LICENSE-content para texto y figuras.
