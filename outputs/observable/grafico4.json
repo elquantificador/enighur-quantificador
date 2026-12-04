@@ -1,0 +1,92 @@
+{
+  "id": "enighur-2026-grafico4",
+  "kind": "horizontal-bar",
+  "config": {
+    "category": "quintil",
+    "series": "quintil",
+    "category_order": ["Q5 (más rico)", "Q4", "Q3", "Q2", "Q1 (más pobre)", "Nacional"],
+    "value": "gasto",
+    "value_label": "Gasto promedio",
+    "value_format": "currency",
+    "label": "etiqueta",
+    "label_offset": 1,
+    "x_label": "Gasto mensual promedio en gasolina por hogar",
+    "x_domain": [0, 75],
+    "margin_left": 130,
+    "hide_legend": true,
+    "palette": {
+      "Q5 (más rico)": "#1F618D",
+      "Q4": "#5499C7",
+      "Q3": "#8CBBD9",
+      "Q2": "#B8D2E8",
+      "Q1 (más pobre)": "#D9E6F2",
+      "Nacional": "#5C6B73"
+    },
+    "tip_fields": [
+      {
+        "field": "quintil",
+        "label": "Quintil"
+      },
+      {
+        "field": "gasto",
+        "label": "Gasto promedio",
+        "format": "currency"
+      },
+      {
+        "field": "participacion",
+        "label": "Parte del gasto monetario",
+        "format": "percent_points"
+      },
+      {
+        "field": "hogares_compran",
+        "label": "Hogares que compran gasolina",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/08_export_observable_json.R",
+  "data": [
+    {
+      "quintil": "Nacional",
+      "gasto": 20.5,
+      "participacion": 3,
+      "hogares_compran": 31.6,
+      "etiqueta": "$20,5 | 3,0%"
+    },
+    {
+      "quintil": "Q1 (más pobre)",
+      "gasto": 2.8,
+      "participacion": 1.4,
+      "hogares_compran": 8.8,
+      "etiqueta": "$2,8 | 1,4%"
+    },
+    {
+      "quintil": "Q2",
+      "gasto": 7.5,
+      "participacion": 1.9,
+      "hogares_compran": 20.1,
+      "etiqueta": "$7,5 | 1,9%"
+    },
+    {
+      "quintil": "Q3",
+      "gasto": 13.1,
+      "participacion": 2.4,
+      "hogares_compran": 28.2,
+      "etiqueta": "$13,1 | 2,4%"
+    },
+    {
+      "quintil": "Q4",
+      "gasto": 23.6,
+      "participacion": 3,
+      "hogares_compran": 40.3,
+      "etiqueta": "$23,6 | 3,0%"
+    },
+    {
+      "quintil": "Q5 (más rico)",
+      "gasto": 55.8,
+      "participacion": 3.7,
+      "hogares_compran": 60.8,
+      "etiqueta": "$55,8 | 3,7%"
+    }
+  ]
+}

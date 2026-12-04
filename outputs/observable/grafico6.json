@@ -1,0 +1,279 @@
+{
+  "id": "enighur-2026-grafico6",
+  "kind": "heatmap",
+  "config": {
+    "x": "region",
+    "y": "producto",
+    "fill": "porcentaje",
+    "cell_label": "etiqueta",
+    "x_domain": ["Nacional", "Costa", "Sierra", "Amazonía/Oriente"],
+    "y_domain": ["Tomate riñón", "Pan común blanco", "Cebolla paiteña", "Huevos", "Leche entera", "Pimiento verde", "Papa chola", "Plátano verde", "Yuca", "Plátano maduro"],
+    "colors": ["#D5DEE8", "#17365A"],
+    "hide_legend": true,
+    "x_axis_top": true,
+    "category_mobile_labels": {
+      "Nacional": "Nac.",
+      "Amazonía/Oriente": "Amaz."
+    },
+    "height": 560,
+    "margin_left": 130,
+    "tip_fields": [
+      {
+        "field": "producto",
+        "label": "Producto"
+      },
+      {
+        "field": "region",
+        "label": "Región"
+      },
+      {
+        "field": "porcentaje",
+        "label": "Hogares que lo compraron",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/08_export_observable_json.R",
+  "data": [
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Tomate riñón",
+      "porcentaje": 58.5,
+      "etiqueta": "58,5%"
+    },
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Cebolla paiteña",
+      "porcentaje": 56.5,
+      "etiqueta": "56,5%"
+    },
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Pan común blanco",
+      "porcentaje": 50,
+      "etiqueta": "50,0%"
+    },
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Huevos",
+      "porcentaje": 47.1,
+      "etiqueta": "47,1%"
+    },
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Plátano verde",
+      "porcentaje": 46.4,
+      "etiqueta": "46,4%"
+    },
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Leche entera",
+      "porcentaje": 39.1,
+      "etiqueta": "39,1%"
+    },
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Pimiento verde",
+      "porcentaje": 31.9,
+      "etiqueta": "31,9%"
+    },
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Papa chola",
+      "porcentaje": 29.1,
+      "etiqueta": "29,1%"
+    },
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Yuca",
+      "porcentaje": 28,
+      "etiqueta": "28,0%"
+    },
+    {
+      "region": "Amazonía/Oriente",
+      "producto": "Plátano maduro",
+      "porcentaje": 13.2,
+      "etiqueta": "13,2%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Cebolla paiteña",
+      "porcentaje": 73.4,
+      "etiqueta": "73,4%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Tomate riñón",
+      "porcentaje": 72.1,
+      "etiqueta": "72,1%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Papa chola",
+      "porcentaje": 59.6,
+      "etiqueta": "59,6%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Pan común blanco",
+      "porcentaje": 59.1,
+      "etiqueta": "59,1%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Pimiento verde",
+      "porcentaje": 58.9,
+      "etiqueta": "58,9%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Huevos",
+      "porcentaje": 58.1,
+      "etiqueta": "58,1%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Leche entera",
+      "porcentaje": 54.5,
+      "etiqueta": "54,5%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Plátano verde",
+      "porcentaje": 45.1,
+      "etiqueta": "45,1%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Yuca",
+      "porcentaje": 18.7,
+      "etiqueta": "18,7%"
+    },
+    {
+      "region": "Costa",
+      "producto": "Plátano maduro",
+      "porcentaje": 10.3,
+      "etiqueta": "10,3%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Tomate riñón",
+      "porcentaje": 64.9,
+      "etiqueta": "64,9%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Pan común blanco",
+      "porcentaje": 64.4,
+      "etiqueta": "64,4%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Cebolla paiteña",
+      "porcentaje": 62.8,
+      "etiqueta": "62,8%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Huevos",
+      "porcentaje": 55.5,
+      "etiqueta": "55,5%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Leche entera",
+      "porcentaje": 52.1,
+      "etiqueta": "52,1%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Pimiento verde",
+      "porcentaje": 44.5,
+      "etiqueta": "44,5%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Papa chola",
+      "porcentaje": 43.9,
+      "etiqueta": "43,9%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Plátano verde",
+      "porcentaje": 36.2,
+      "etiqueta": "36,2%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Yuca",
+      "porcentaje": 14.9,
+      "etiqueta": "14,9%"
+    },
+    {
+      "region": "Nacional",
+      "producto": "Plátano maduro",
+      "porcentaje": 13.9,
+      "etiqueta": "13,9%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Pan común blanco",
+      "porcentaje": 71.7,
+      "etiqueta": "71,7%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Tomate riñón",
+      "porcentaje": 57.8,
+      "etiqueta": "57,8%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Huevos",
+      "porcentaje": 53.5,
+      "etiqueta": "53,5%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Cebolla paiteña",
+      "porcentaje": 52,
+      "etiqueta": "52,0%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Leche entera",
+      "porcentaje": 51,
+      "etiqueta": "51,0%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Pimiento verde",
+      "porcentaje": 30.3,
+      "etiqueta": "30,3%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Papa chola",
+      "porcentaje": 28.3,
+      "etiqueta": "28,3%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Plátano verde",
+      "porcentaje": 25.3,
+      "etiqueta": "25,3%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Plátano maduro",
+      "porcentaje": 17.8,
+      "etiqueta": "17,8%"
+    },
+    {
+      "region": "Sierra",
+      "producto": "Yuca",
+      "porcentaje": 9.4,
+      "etiqueta": "9,4%"
+    }
+  ]
+}

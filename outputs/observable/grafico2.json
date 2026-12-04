@@ -1,0 +1,213 @@
+{
+  "id": "enighur-2026-grafico2",
+  "kind": "histogram",
+  "config": {
+    "x": "centro",
+    "x1": "xmin",
+    "x2": "xmax",
+    "y": "porcentaje",
+    "label": "tramo",
+    "tip_hide_x": true,
+    "value": "porcentaje",
+    "value_label": "Hogares",
+    "value_format": "percent_points",
+    "y_format": "percent_points",
+    "y_label": "Porcentaje de hogares",
+    "x_label": "Ingreso monetario corriente mensual del hogar",
+    "x_format": "currency",
+    "x_domain_max": 2500,
+    "palette": {
+      "Hogares": "#2D6A9F"
+    },
+    "reference_lines": {
+      "mediana": {
+        "value": 620,
+        "label": "Mediana 2025: $620",
+        "short_label": "Mediana: $620",
+        "label_x": 660,
+        "label_y": 10.6,
+        "color": "#A8400A",
+        "dashed": true,
+        "textAnchor": "start"
+      }
+    }
+  },
+  "source_script": "code/analysis/08_export_observable_json.R",
+  "data": [
+    {
+      "xmin": 0,
+      "xmax": 100,
+      "centro": 50,
+      "porcentaje": 2.79,
+      "tramo": "$0 a $100"
+    },
+    {
+      "xmin": 100,
+      "xmax": 200,
+      "centro": 150,
+      "porcentaje": 7.02,
+      "tramo": "$100 a $200"
+    },
+    {
+      "xmin": 200,
+      "xmax": 300,
+      "centro": 250,
+      "porcentaje": 9.58,
+      "tramo": "$200 a $300"
+    },
+    {
+      "xmin": 300,
+      "xmax": 400,
+      "centro": 350,
+      "porcentaje": 10.39,
+      "tramo": "$300 a $400"
+    },
+    {
+      "xmin": 400,
+      "xmax": 500,
+      "centro": 450,
+      "porcentaje": 10.92,
+      "tramo": "$400 a $500"
+    },
+    {
+      "xmin": 500,
+      "xmax": 600,
+      "centro": 550,
+      "porcentaje": 9.91,
+      "tramo": "$500 a $600"
+    },
+    {
+      "xmin": 600,
+      "xmax": 700,
+      "centro": 650,
+      "porcentaje": 7.91,
+      "tramo": "$600 a $700"
+    },
+    {
+      "xmin": 700,
+      "xmax": 800,
+      "centro": 750,
+      "porcentaje": 6.3,
+      "tramo": "$700 a $800"
+    },
+    {
+      "xmin": 800,
+      "xmax": 900,
+      "centro": 850,
+      "porcentaje": 5.64,
+      "tramo": "$800 a $900"
+    },
+    {
+      "xmin": 900,
+      "xmax": 1000,
+      "centro": 950,
+      "porcentaje": 4.61,
+      "tramo": "$900 a $1,000"
+    },
+    {
+      "xmin": 1000,
+      "xmax": 1100,
+      "centro": 1050,
+      "porcentaje": 3.86,
+      "tramo": "$1,000 a $1,100"
+    },
+    {
+      "xmin": 1100,
+      "xmax": 1200,
+      "centro": 1150,
+      "porcentaje": 3.27,
+      "tramo": "$1,100 a $1,200"
+    },
+    {
+      "xmin": 1200,
+      "xmax": 1300,
+      "centro": 1250,
+      "porcentaje": 2.89,
+      "tramo": "$1,200 a $1,300"
+    },
+    {
+      "xmin": 1300,
+      "xmax": 1400,
+      "centro": 1350,
+      "porcentaje": 2.48,
+      "tramo": "$1,300 a $1,400"
+    },
+    {
+      "xmin": 1400,
+      "xmax": 1500,
+      "centro": 1450,
+      "porcentaje": 2.22,
+      "tramo": "$1,400 a $1,500"
+    },
+    {
+      "xmin": 1500,
+      "xmax": 1600,
+      "centro": 1550,
+      "porcentaje": 1.75,
+      "tramo": "$1,500 a $1,600"
+    },
+    {
+      "xmin": 1600,
+      "xmax": 1700,
+      "centro": 1650,
+      "porcentaje": 1.37,
+      "tramo": "$1,600 a $1,700"
+    },
+    {
+      "xmin": 1700,
+      "xmax": 1800,
+      "centro": 1750,
+      "porcentaje": 1.32,
+      "tramo": "$1,700 a $1,800"
+    },
+    {
+      "xmin": 1800,
+      "xmax": 1900,
+      "centro": 1850,
+      "porcentaje": 1.29,
+      "tramo": "$1,800 a $1,900"
+    },
+    {
+      "xmin": 1900,
+      "xmax": 2000,
+      "centro": 1950,
+      "porcentaje": 0.96,
+      "tramo": "$1,900 a $2,000"
+    },
+    {
+      "xmin": 2000,
+      "xmax": 2100,
+      "centro": 2050,
+      "porcentaje": 0.93,
+      "tramo": "$2,000 a $2,100"
+    },
+    {
+      "xmin": 2100,
+      "xmax": 2200,
+      "centro": 2150,
+      "porcentaje": 0.74,
+      "tramo": "$2,100 a $2,200"
+    },
+    {
+      "xmin": 2200,
+      "xmax": 2300,
+      "centro": 2250,
+      "porcentaje": 0.61,
+      "tramo": "$2,200 a $2,300"
+    },
+    {
+      "xmin": 2300,
+      "xmax": 2400,
+      "centro": 2350,
+      "porcentaje": 0.61,
+      "tramo": "$2,300 a $2,400"
+    },
+    {
+      "xmin": 2400,
+      "xmax": 2500,
+      "centro": 2450,
+      "porcentaje": 0.63,
+      "tramo": "$2,400 a $2,500"
+    }
+  ]
+}
