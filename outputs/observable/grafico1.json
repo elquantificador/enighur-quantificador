@@ -1,0 +1,179 @@
+{
+  "id": "enighur-2026-grafico1",
+  "kind": "flow",
+  "config": {
+    "value_format": "currency_round",
+    "show_shares": true,
+    "share_with_value": true,
+    "height": 560,
+    "height_compact": 640
+  },
+  "source_script": "code/analysis/08_export_observable_json.R",
+  "data": [],
+  "nodes": [
+    {
+      "node_id": "root",
+      "stage": 0,
+      "label": "Ingreso monetario",
+      "value": 889.018506230892,
+      "color": "#F8F9FA",
+      "share": 1
+    },
+    {
+      "node_id": "mid-1",
+      "stage": 1,
+      "label": "Gto. corriente",
+      "value": 641.960091268146,
+      "color": "#2D6A9F",
+      "share": 0.722099806436896
+    },
+    {
+      "node_id": "mid-2",
+      "stage": 1,
+      "label": "Otro gto.",
+      "value": 41.7278830209952,
+      "color": "#8D99AE",
+      "share": 0.0469370240647811
+    },
+    {
+      "node_id": "mid-3",
+      "stage": 1,
+      "label": "Ahorro",
+      "value": 205.330531941751,
+      "color": "#1B4332",
+      "share": 0.230963169498323
+    },
+    {
+      "node_id": "right-1",
+      "stage": 2,
+      "label": "Alimentos y restaurantes",
+      "value": 202.767267942912,
+      "color": "#4E9A51",
+      "share": 0.228079917933958
+    },
+    {
+      "node_id": "right-2",
+      "stage": 2,
+      "label": "Vivienda y servicios",
+      "value": 69.6612164022191,
+      "color": "#3A7EBF",
+      "share": 0.0783574424086589
+    },
+    {
+      "node_id": "right-3",
+      "stage": 2,
+      "label": "Muebles",
+      "value": 39.4935207703324,
+      "color": "#7B5EA7",
+      "share": 0.0444237330196536
+    },
+    {
+      "node_id": "right-4",
+      "stage": 2,
+      "label": "Vestimenta",
+      "value": 40.2855083319349,
+      "color": "#D4702A",
+      "share": 0.0453145891222563
+    },
+    {
+      "node_id": "right-5",
+      "stage": 2,
+      "label": "Transporte",
+      "value": 82.7864337640639,
+      "color": "#C94040",
+      "share": 0.0931211591028038
+    },
+    {
+      "node_id": "right-6",
+      "stage": 2,
+      "label": "Salud",
+      "value": 49.3366116992612,
+      "color": "#E8A838",
+      "share": 0.0554955958210927
+    },
+    {
+      "node_id": "right-7",
+      "stage": 2,
+      "label": "Recreación y educación",
+      "value": 55.1660932628863,
+      "color": "#5BA3A0",
+      "share": 0.0620528064109375
+    },
+    {
+      "node_id": "right-8",
+      "stage": 2,
+      "label": "Otros",
+      "value": 102.463439094536,
+      "color": "#8C8C8C",
+      "share": 0.115254562617535
+    }
+  ],
+  "links": [
+    {
+      "source": "root",
+      "target": "mid-1",
+      "value": 641.960091268146,
+      "color": "#2D6A9F"
+    },
+    {
+      "source": "root",
+      "target": "mid-2",
+      "value": 41.7278830209952,
+      "color": "#8D99AE"
+    },
+    {
+      "source": "root",
+      "target": "mid-3",
+      "value": 205.330531941751,
+      "color": "#1B4332"
+    },
+    {
+      "source": "mid-1",
+      "target": "right-1",
+      "value": 202.767267942912,
+      "color": "#4E9A51"
+    },
+    {
+      "source": "mid-1",
+      "target": "right-2",
+      "value": 69.6612164022191,
+      "color": "#3A7EBF"
+    },
+    {
+      "source": "mid-1",
+      "target": "right-3",
+      "value": 39.4935207703324,
+      "color": "#7B5EA7"
+    },
+    {
+      "source": "mid-1",
+      "target": "right-4",
+      "value": 40.2855083319349,
+      "color": "#D4702A"
+    },
+    {
+      "source": "mid-1",
+      "target": "right-5",
+      "value": 82.7864337640639,
+      "color": "#C94040"
+    },
+    {
+      "source": "mid-1",
+      "target": "right-6",
+      "value": 49.3366116992612,
+      "color": "#E8A838"
+    },
+    {
+      "source": "mid-1",
+      "target": "right-7",
+      "value": 55.1660932628863,
+      "color": "#5BA3A0"
+    },
+    {
+      "source": "mid-1",
+      "target": "right-8",
+      "value": 102.463439094536,
+      "color": "#8C8C8C"
+    }
+  ]
+}

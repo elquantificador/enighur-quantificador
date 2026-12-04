@@ -1,0 +1,97 @@
+{
+  "id": "enighur-2026-grafico3",
+  "kind": "box",
+  "config": {
+    "x": "quintil",
+    "low": "p10",
+    "q1": "p25",
+    "median": "p50",
+    "q3": "p75",
+    "high": "p90",
+    "median_label": "etiqueta",
+    "value": "p50",
+    "value_format": "currency_round",
+    "y_label": "Gasto monetario total mensual por hogar",
+    "x_label": "Quintiles de ingreso",
+    "palette": ["#A7BED3", "#7DA6C2", "#5B8FB4", "#2E6E98", "#154360"],
+    "tip_fields": [
+      {
+        "field": "quintil",
+        "label": "Quintil"
+      },
+      {
+        "field": "p90",
+        "label": "Percentil 90",
+        "format": "currency_round"
+      },
+      {
+        "field": "p75",
+        "label": "Percentil 75",
+        "format": "currency_round"
+      },
+      {
+        "field": "p50",
+        "label": "Mediana",
+        "format": "currency_round"
+      },
+      {
+        "field": "p25",
+        "label": "Percentil 25",
+        "format": "currency_round"
+      },
+      {
+        "field": "p10",
+        "label": "Percentil 10",
+        "format": "currency_round"
+      }
+    ]
+  },
+  "source_script": "code/analysis/08_export_observable_json.R",
+  "data": [
+    {
+      "quintil": "Q1 (más pobre)",
+      "p10": 81.47,
+      "p25": 129.31,
+      "p50": 200.3,
+      "p75": 260.54,
+      "p90": 315.37,
+      "etiqueta": "$200"
+    },
+    {
+      "quintil": "Q2",
+      "p10": 260.33,
+      "p25": 317.86,
+      "p50": 378.96,
+      "p75": 444.67,
+      "p90": 514.97,
+      "etiqueta": "$379"
+    },
+    {
+      "quintil": "Q3",
+      "p10": 367.55,
+      "p25": 451.1,
+      "p50": 542.24,
+      "p75": 635.8,
+      "p90": 734.48,
+      "etiqueta": "$542"
+    },
+    {
+      "quintil": "Q4",
+      "p10": 478.44,
+      "p25": 610.2,
+      "p50": 761.75,
+      "p75": 917.25,
+      "p90": 1098.41,
+      "etiqueta": "$762"
+    },
+    {
+      "quintil": "Q5 (más rico)",
+      "p10": 714.02,
+      "p25": 972.81,
+      "p50": 1277.3,
+      "p75": 1773.67,
+      "p90": 2523.19,
+      "etiqueta": "$1,277"
+    }
+  ]
+}

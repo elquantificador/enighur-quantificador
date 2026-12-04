@@ -7,8 +7,8 @@
 #   ellas solo corre el gráfico 1, que usa extractos versionados.
 # Inputs:  data/raw/enighur, data/raw/enemdu,
 #   data/raw/tabulados_enighur_2025 y data/intermediate/mapeo_categorias_gasto.csv
-# Outputs: data/intermediate/grafico1_processed.rds, outputs/graphs y
-#   outputs/tables
+# Outputs: data/intermediate/grafico1_processed.rds, outputs/graphs,
+#   outputs/tables y outputs/observable
 # ============================================================
 
 # 0. Setup ----
@@ -28,7 +28,8 @@ inec_scripts <- c(
   "code/analysis/04_summarise_ingresos_hogares_2025.R",
   "code/analysis/05_summarise_gasto_componentes_2025.R",
   "code/analysis/06_plot_productos_alimentos_region.R",
-  "code/analysis/07_plot_grafico1.R"
+  "code/analysis/07_plot_grafico1.R",
+  "code/analysis/08_export_observable_json.R"
 )
 
 # Bases del INEC que no se versionan y se descargan a mano.

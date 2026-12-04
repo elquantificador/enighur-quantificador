@@ -1,0 +1,66 @@
+{
+  "id": "enighur-2026-grafico5",
+  "kind": "horizontal-bar",
+  "config": {
+    "category": "provincia",
+    "series": "provincia",
+    "value": "mediana",
+    "value_label": "Mediana del gasto",
+    "value_format": "currency_round",
+    "label": "etiqueta",
+    "label_offset": 15,
+    "x_label": "Gasto corriente total mensual por hogar",
+    "x_domain": [0, 2100],
+    "x_ticks_compact": [0, 1000, 2000],
+    "margin_left": 110,
+    "hide_legend": true,
+    "palette": {
+      "Galápagos": "#C84244",
+      "Azuay": "#6FA8DC",
+      "Pichincha": "#6FA8DC",
+      "Guayas": "#6FA8DC",
+      "Tungurahua": "#6FA8DC"
+    },
+    "tip_fields": [
+      {
+        "field": "provincia",
+        "label": "Provincia"
+      },
+      {
+        "field": "mediana",
+        "label": "Mediana del gasto",
+        "format": "currency_round"
+      }
+    ],
+    "reference_x": 736.94,
+    "reference_label": "Mediana nacional: $737"
+  },
+  "source_script": "code/analysis/08_export_observable_json.R",
+  "data": [
+    {
+      "provincia": "Galápagos",
+      "mediana": 1632.48,
+      "etiqueta": "$1,632"
+    },
+    {
+      "provincia": "Azuay",
+      "mediana": 872.88,
+      "etiqueta": "$873"
+    },
+    {
+      "provincia": "Pichincha",
+      "mediana": 859.67,
+      "etiqueta": "$860"
+    },
+    {
+      "provincia": "Guayas",
+      "mediana": 772.39,
+      "etiqueta": "$772"
+    },
+    {
+      "provincia": "Tungurahua",
+      "mediana": 753.63,
+      "etiqueta": "$754"
+    }
+  ]
+}
