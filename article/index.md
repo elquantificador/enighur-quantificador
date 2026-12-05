@@ -17,7 +17,7 @@ tags:
 - INEC
 - Consumo
 description: Daniel Sánchez provee una lectura cuantitativa de los ingresos y gastos de los ecuatorianos, doce años después de que la última encuesta ENIGHUR se realizó en Ecuador.
-doc_id: QNT-A705-5508-758A
+doc_id: QNT-415D-0334-E4EE
 edition: Enero-Junio 2026
 bibliography: references.bib
 csl: citation-es.csl
@@ -93,7 +93,7 @@ A propósito de las diferencias entre los hogares más ricos y pobres, es posibl
 
 Este patrón es consistente con lo que encuentra la literatura económica. El Banco Mundial documenta que, conforme aumenta el gasto total, la participación de alimentos y bebidas tiende a bajar, mientras que transporte gana peso [@worldbankconsumptionmarket]. La implicación para inflación es importante: no todas las familias enfrentan la misma **"inflación efectiva"**. Un trabajo del Fondo Monetario Internacional muestra que aumentos en precios de alimentos afectan de forma desproporcionada a hogares de menores ingresos, porque esos rubros ocupan una parte mayor de su canasta y porque, ante esos choques, suelen recortar cantidad o calidad de alimentos y también gasto en salud y educación [@amaglobeli2023policy].
 
-Esto también ayuda a entender por qué el aumento del IVA en este periodo pega más a los hogares de menores ingresos: al ser un impuesto al consumo, y al concentrarse su gasto en bienes esenciales, su efecto es regresivo en la práctica. Por eso, cuando suben más rápido los precios de bienes esenciales, o cuando se encarece el consumo por impuestos indirectos, la presión sobre las familias más pobres es mayor.
+Esto también ayuda a entender por qué el aumento del IVA en este periodo pega más a los hogares de menores ingresos: al ser un impuesto al consumo, y al concentrarse su gasto en bienes esenciales, su efecto es regresivo en la práctica.[^5] Por eso, cuando suben más rápido los precios de bienes esenciales, o cuando se encarece el consumo por impuestos indirectos, la presión sobre las familias más pobres es mayor.
 
 # La gasolina es, sobre todo, un gasto de hogares de mayores ingresos
 
@@ -187,5 +187,6 @@ Puedes consultar tres resultados relacionados en nuestras visualizaciones: [cóm
 [^2]: INEC reporta un ingreso más alto con la misma encuesta, puesto que se consideran ingresos no monetarios mediante estimaciones de su valor en especie. El valor de $889 corresponde únicamente a ingresos monetarios y es la mejor estimación disponible para este periodo.
 [^3]: Formalmente, gasto en bienes y servicios dedicado a satisfacer necesidades y deseos cotidianos.
 [^4]: Cabe recalcar que la ENIGHUR no pregunta directamente sobre el ahorro; esta es una variable calculada por mí, restando los agregados y dividiendo para el número de hogares que la encuesta representa. Esta es una práctica común para el análisis de proporciones. Para entender mejor las tendencias de los valores en dólares, es mejor utilizar percentiles: el 50% de hogares solo ahorran hasta $69 mensuales.
+[^5]: Es cierto que el IVA grava solo ciertos productos y que muchos bienes que el Estado considera esenciales tienen tarifa 0%. Pero la definición de bienes esenciales de los gobiernos no es necesariamente válida para los hogares, porque lo esencial evoluciona rápido y las burocracias, lento. Por ejemplo, hoy es prácticamente indispensable contar con internet, y este servicio paga la tarifa general de IVA.
 
 
